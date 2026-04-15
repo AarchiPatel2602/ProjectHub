@@ -1,0 +1,35 @@
+# 🔐 Sensitive config files
+config.php
+db.php
+db_connection.php
+.env
+
+# 📦 Composer dependencies (optional)
+vendor/
+
+# 📁 Uploads (user files)
+uploads/
+
+# 🧾 Logs & debug files
+*.log
+*.txt
+
+# 🗄️ Database dumps (optional - include only if needed)
+# Uncomment below if you DON'T want SQL files on GitHub
+# *.sql
+
+# 🖼️ OS files
+.DS_Store
+Thumbs.db
+
+# 💻 IDE files
+.vscode/
+.idea/
+
+# 🔄 Temporary files
+temp/
+cache/
+
+# 📤 PHPMailer (optional handling)
+# If you used full PHPMailer folder, you can keep it OR ignore:
+# PHPMailer-master/
